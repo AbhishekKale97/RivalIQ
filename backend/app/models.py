@@ -29,6 +29,7 @@ class HealthResponse(BaseModel):
     status: Literal["ok"]
     service: str
     mode: Literal["gemini", "demo-fallback"]
+    storage_mode: str = "local"
     gemini_configured: bool
     model: str
     tournament_capacity: int

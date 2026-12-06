@@ -1,8 +1,8 @@
-import json
 import re
 from pathlib import Path
 from typing import Optional
 
+from .kb_storage import KnowledgeBaseStorage, LocalKnowledgeBaseStorage
 from .models import SourceReference, StoryEntry
 
 
@@ -26,17 +26,20 @@ class KnowledgeBaseService:
     without modifying API routes or UI components.
     """
 
-    def __init__(self, kb_dir: Path) -> None:
+    def __init__(
+        self,
+        kb_dir: Path,
+        storage: Optional[KnowledgeBaseStorage] = None,
+    ) -> None:
         self.kb_dir = kb_dir
+        self.storage: KnowledgeBaseStorage = storage or LocalKnowledgeBaseStorage(kb_dir)
         self._load()
 
     def reload(self) -> None:
         self._load()
 
     def _load_json(self, filename: str) -> dict:
-        path = self.kb_dir / filename
-        with path.open("r", encoding="utf-8") as fh:
-            return json.load(fh)
+        return self.storage.read_doc(filename)
 
     def _load(self) -> None:
         self.tournaments_data = self._load_json("tournaments.json")

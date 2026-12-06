@@ -13,6 +13,7 @@ from .ingestion_models import (
     SourceIngestionResponse,
 )
 from .ingestion_service import KnowledgeIngestionService
+from .kb_storage import StorageError, create_kb_storage
 from .knowledge_service import KnowledgeBaseService
 from .management_service import ConflictError, TournamentEncounterManagementService
 from .models import ChatRequest, ChatResponse, HealthResponse, StoriesResponse, StoryEntry
@@ -46,8 +47,12 @@ logging.basicConfig(
 logger = logging.getLogger("rivaliq.api")
 
 initial_settings = get_settings()
-knowledge_base = KnowledgeBaseService(initial_settings.knowledge_base_dir)
-universal_kb = UniversalKnowledgeBaseService(initial_settings.knowledge_base_dir)
+kb_storage = create_kb_storage(initial_settings)
+if initial_settings.knowledge_base_storage == "supabase":
+    kb_storage.seed_missing_docs(initial_settings.knowledge_base_dir)
+
+knowledge_base = KnowledgeBaseService(initial_settings.knowledge_base_dir, storage=kb_storage)
+universal_kb = UniversalKnowledgeBaseService(initial_settings.knowledge_base_dir, storage=kb_storage)
 encounter_matcher = EncounterMatchingService(universal_kb)
 ingestion_service = KnowledgeIngestionService(
     initial_settings,
@@ -71,14 +76,17 @@ def _run_managed(fn):
         return fn()
     except ConflictError as exc:
         raise HTTPException(status_code=409, detail=str(exc)) from exc
+    except StorageError as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc
     except KeyError as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from exc
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
 
 logger.info(
-    "RivalIQ backend initialized | env_file_exists=%s | gemini_configured=%s | model=%s | universal_incidents=%d",
+    "RivalIQ backend initialized | env_file_exists=%s | storage=%s | gemini_configured=%s | model=%s | universal_incidents=%d",
     initial_settings.env_file_exists,
+    kb_storage.mode,
     initial_settings.gemini_configured,
     initial_settings.gemini_model,
     len(universal_kb.incidents),
@@ -108,6 +116,7 @@ def health_check() -> HealthResponse:
         status="ok",
         service="RivalIQ FastAPI Backend",
         mode="gemini" if current_settings.gemini_configured else "demo-fallback",
+        storage_mode=kb_storage.mode,
         gemini_configured=current_settings.gemini_configured,
         model=current_settings.gemini_model,
         tournament_capacity=counts["tournament_capacity"],
@@ -336,20 +345,25 @@ def match_encounter_backstory(payload: EncounterMatchRequest) -> EncounterMatchR
 @app.post("/api/ingestion/extract", response_model=SourceIngestionResponse)
 async def extract_incidents_from_source(payload: SourceIngestionRequest) -> SourceIngestionResponse:
     ingestion_service.settings = get_settings()
-    return await ingestion_service.ingest_source(payload)
+    try:
+        return await ingestion_service.ingest_source(payload)
+    except StorageError as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc
 
 
 @app.get("/api/ingestion/candidates", response_model=CandidateListResponse)
 def list_ingestion_candidates(
     review_status: Optional[str] = Query(default=None),
 ) -> CandidateListResponse:
-    return ingestion_service.list_candidates(review_status=review_status)
+    return _run_managed(lambda: ingestion_service.list_candidates(review_status=review_status))
 
 
 @app.post("/api/ingestion/candidates/{candidate_id}/approve", response_model=CandidateActionResponse)
 def approve_ingestion_candidate(candidate_id: str) -> CandidateActionResponse:
     try:
         return ingestion_service.approve_candidate(candidate_id)
+    except StorageError as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc
     except KeyError as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from exc
     except ValueError as exc:
@@ -360,6 +374,8 @@ def approve_ingestion_candidate(candidate_id: str) -> CandidateActionResponse:
 def reject_ingestion_candidate(candidate_id: str) -> CandidateActionResponse:
     try:
         return ingestion_service.reject_candidate(candidate_id)
+    except StorageError as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc
     except KeyError as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from exc
     except ValueError as exc:

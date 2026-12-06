@@ -5,7 +5,8 @@ AI-Powered Esports Intelligence API serving grounded BGMI story context and Gemi
 ## Architecture
 
 - `app/main.py` — FastAPI application (`GET /health`, `GET /api/stories`, `POST /api/chat`, `GET /api/kb/sports`, `GET /api/kb/incidents`, `GET /api/kb/encounters`, `GET /api/matches/{match_id}/encounters`, `GET /api/encounters/{encounter_id}/backstory`, `POST /api/encounters/match`, `POST /api/ingestion/extract`, `GET /api/ingestion/candidates`, `POST /api/ingestion/candidates/{candidate_id}/approve`, `POST /api/ingestion/candidates/{candidate_id}/reject`, plus Phase 6 `/api/tournaments`, `/api/matches`, and `/api/manage/*` curation routes)
-- `app/config.py` — Environment configuration (`GEMINI_API_KEY`, `GEMINI_MODEL`, `CORS_ORIGINS`)
+- `app/config.py` — Environment configuration (`GEMINI_API_KEY`, `GEMINI_MODEL`, `CORS_ORIGINS`, `KNOWLEDGE_BASE_STORAGE`, `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`)
+- `app/kb_storage.py` — Knowledge-base storage abstraction supporting `local` JSON files and persistent `supabase` PostgreSQL storage (`knowledge_base_documents` table with startup seeding and no silent local fallback)
 - `app/knowledge_service.py` — Story & Ask RivalIQ loader/retriever (independent from API and UI)
 - `app/universal_models.py` & `app/universal_kb_service.py` — Phase 1 Universal Rivalry Knowledge Base validation & multi-sport retrieval (`sport_id`, `team_id`, `person_id`, `match_id`, tournaments)
 - `app/encounter_matching_service.py` — Phase 2 Encounter Matching Engine (relevance scoring, third-party filtering, `show_card` gating, story caching)
@@ -66,3 +67,14 @@ pytest tests
 - `POST /api/manage/encounters/{encounter_id}/validate` — Validates participants, timestamps, incidents, sources, and duplicates
 - `POST /api/manage/encounters/{encounter_id}/approve` & `/reject` — Publishes or excludes encounters from `GET /api/matches/{match_id}/encounters`
 - `POST /api/manage/encounters/{encounter_id}/link-incidents` — Updates incident/source links and invalidates cached story cards
+
+## Production Persistence (Supabase PostgreSQL)
+
+1. Run [supabase_schema.sql](supabase_schema.sql) in your Supabase SQL Editor to create `public.knowledge_base_documents` with Row Level Security enabled and anonymous/authenticated writes blocked.
+2. Configure backend environment variables on your host:
+   - `KNOWLEDGE_BASE_STORAGE=supabase`
+   - `SUPABASE_URL=https://<your-project>.supabase.co`
+   - `SUPABASE_SERVICE_ROLE_KEY=<your-service-role-key>` (server-side only; never expose to frontend)
+   - `GEMINI_API_KEY=<your-gemini-key>`
+   - `CORS_ORIGINS=https://<your-frontend-domain>`
+3. Start the server with `uvicorn app.main:app --host 0.0.0.0 --port $PORT`. On first startup, missing document rows are automatically seeded from `knowledge_base/*.json` without overwriting any rows already stored in Supabase.

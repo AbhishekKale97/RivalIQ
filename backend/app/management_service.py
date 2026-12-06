@@ -101,22 +101,12 @@ class TournamentEncounterManagementService:
         self._on_kb_updated = on_kb_updated
 
     def _read_json_list(self, filename: str, key: str) -> tuple[dict, list[dict]]:
-        path = self.kb.kb_dir / filename
-        if not path.exists():
-            data: dict = {"schema_version": "1.0", key: []}
-            return data, []
-        with path.open("r", encoding="utf-8") as fh:
-            data = json.load(fh)
+        data = self.kb.storage.read_doc(filename, default={"schema_version": "1.0", key: []})
         items = data.setdefault(key, [])
         return data, items
 
     def _write_json_file(self, filename: str, payload: dict) -> None:
-        path = self.kb.kb_dir / filename
-        tmp_path = self.kb.kb_dir / f".{filename}.tmp"
-        with tmp_path.open("w", encoding="utf-8") as fh:
-            json.dump(payload, fh, indent=2, ensure_ascii=False)
-            fh.write("\n")
-        tmp_path.replace(path)
+        self.kb.storage.write_doc(filename, payload)
 
     def _refresh_runtime_state(self) -> None:
         self.kb.reload()

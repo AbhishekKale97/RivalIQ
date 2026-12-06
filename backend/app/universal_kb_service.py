@@ -1,7 +1,7 @@
-import json
 from pathlib import Path
 from typing import Optional
 
+from .kb_storage import KnowledgeBaseStorage, LocalKnowledgeBaseStorage
 from .universal_models import (
     EncounterBackstoryResponse,
     HydratedIncidentResponse,
@@ -24,8 +24,13 @@ class UniversalKnowledgeBaseService:
     for unknown entities.
     """
 
-    def __init__(self, kb_dir: Path) -> None:
+    def __init__(
+        self,
+        kb_dir: Path,
+        storage: Optional[KnowledgeBaseStorage] = None,
+    ) -> None:
         self.kb_dir = kb_dir
+        self.storage: KnowledgeBaseStorage = storage or LocalKnowledgeBaseStorage(kb_dir)
         self.version = 0
         self._load_and_validate()
 
@@ -34,16 +39,10 @@ class UniversalKnowledgeBaseService:
         self.version += 1
 
     def _load_json(self, filename: str) -> dict:
-        path = self.kb_dir / filename
-        with path.open("r", encoding="utf-8") as fh:
-            return json.load(fh)
+        return self.storage.read_doc(filename)
 
     def _load_optional_json(self, filename: str) -> dict:
-        path = self.kb_dir / filename
-        if not path.exists():
-            return {}
-        with path.open("r", encoding="utf-8") as fh:
-            return json.load(fh)
+        return self.storage.read_doc(filename, default={})
 
     def _load_and_validate(self) -> None:
         sports_raw = self._load_json("sports.json").get("sports", [])

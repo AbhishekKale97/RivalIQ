@@ -183,20 +183,17 @@ class KnowledgeIngestionService:
         self._ensure_pending_file()
 
     def _ensure_pending_file(self) -> None:
-        if not self.pending_file.exists():
+        if not self.kb.storage.exists(self.pending_file.name):
             self._write_json(
                 self.pending_file,
                 {"schema_version": "1.0", "submissions": [], "candidates": []},
             )
 
     def _read_json(self, path: Path) -> dict:
-        with path.open("r", encoding="utf-8") as fh:
-            return json.load(fh)
+        return self.kb.storage.read_doc(path.name)
 
     def _write_json(self, path: Path, payload: dict) -> None:
-        with path.open("w", encoding="utf-8") as fh:
-            json.dump(payload, fh, indent=2, ensure_ascii=False)
-            fh.write("\n")
+        self.kb.storage.write_doc(path.name, payload)
 
     def _load_pending_store(self) -> dict:
         self._ensure_pending_file()
