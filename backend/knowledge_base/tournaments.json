@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "tournaments": [
+    {
+      "tournament_id": "bgms-s5-gf",
+      "name": "BGMS Season 5",
+      "sport_id": "bgmi",
+      "stage": "BGMS Season 5 Grand Finals",
+      "game": "BGMI",
+      "max_teams": 16,
+      "loaded_team_count": 2,
+      "notes": "Architecture supports registering all 16 Grand Finals teams and multiple match days."
+    },
+    {
+      "tournament_id": "bgmi-bmsd-2026",
+      "name": "BMSD",
+      "sport_id": "bgmi",
+      "season": "2026",
+      "stage": "BMSD",
+      "game": null,
+      "max_teams": null,
+      "loaded_team_count": null,
+      "notes": null,
+      "created_at": "2026-12-05T07:09:34.027244+00:00"
+    },
+    {
+      "tournament_id": "bgmi-bmsd-grand-finals",
+      "name": "BMSD Grand Finals",
+      "sport_id": "bgmi",
+      "season": null,
+      "stage": "Grand Finals",
+      "game": null,
+      "max_teams": null,
+      "loaded_team_count": null,
+      "notes": null,
+      "created_at": "2026-12-05T07:25:12.000000+00:00"
+    },
+    {
+      "tournament_id": "bgmi-curated-broadcasts",
+      "name": "BGMI Broadcast Segments",
+      "sport_id": "bgmi",
+      "season": null,
+      "stage": "Curated Matchups",
+      "game": null,
+      "max_teams": null,
+      "loaded_team_count": null,
+      "notes": "Curated BGMI broadcast segments linked directly to verified match timestamps.",
+      "created_at": "2026-12-05T14:03:19.443852+00:00"
+    },
+    {
+      "tournament_id": "bgt-2024-25",
+      "name": "Border-Gavaskar Trophy 2024-25",
+      "sport_id": "cricket",
+      "season": "2024-25",
+      "stage": "4th Test (Boxing Day)",
+      "game": null,
+      "max_teams": null,
+      "loaded_team_count": null,
+      "notes": "Australia vs India Boxing Day Test at the Melbourne Cricket Ground on December 26, 2024.",
+      "created_at": "2026-12-06T06:47:10.759460+00:00"
+    },
+    {
+      "tournament_id": "ipl-2023",
+      "name": "Indian Premier League 2023",
+      "sport_id": "cricket",
+      "season": "2023",
+      "stage": "Match 43 · Ekana Stadium, Lucknow",
+      "game": null,
+      "max_teams": null,
+      "loaded_team_count": null,
+      "notes": "May 1, 2023 IPL 2023 Match 43 in Lucknow; RCB won by 18 runs.",
+      "created_at": "2026-12-06T07:42:42.625650+00:00"
+    },
+    {
+      "tournament_id": "ipl-2014",
+      "name": "Indian Premier League 2014",
+      "sport_id": "cricket",
+      "season": "2014",
+      "stage": "Match 27 · Wankhede Stadium, Mumbai",
+      "game": null,
+      "max_teams": null,
+      "loaded_team_count": null,
+      "notes": "May 6, 2014 IPL 2014 Match 27 at Wankhede Stadium, Mumbai.",
+      "created_at": "2026-12-06T07:42:42.798480+00:00"
+    }
+  ]
+}

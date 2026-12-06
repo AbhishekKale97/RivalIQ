@@ -1,0 +1,291 @@
+.story-notif {
+  border-radius: var(--radius-xl);
+  padding: 16px 18px;
+  background:
+    radial-gradient(circle at 8% 12%, rgba(168, 85, 247, 0.2), transparent 52%),
+    radial-gradient(circle at 92% 88%, rgba(56, 189, 248, 0.16), transparent 52%),
+    var(--bg-panel);
+  border: 1px solid rgba(168, 85, 247, 0.48);
+  box-shadow: var(--shadow-glow), var(--shadow-panel);
+  animation: notifSlideBeside 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes notifSlideBeside {
+  from {
+    opacity: 0;
+    transform: translateX(12px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+.story-notif__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.story-notif__badges {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.story-notif__alert-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--accent-purple), var(--accent-blue-strong));
+  color: #fff;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.story-notif__cat-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: rgba(8, 10, 16, 0.65);
+  border: 1px solid var(--border-strong);
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.story-notif__status-badge,
+.story-notif__attr-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.1);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-size: 10.5px;
+  font-weight: 500;
+}
+
+.story-notif__sources-title {
+  font-size: 10.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.story-notif__source-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--accent-blue);
+  text-decoration: underline;
+}
+
+.story-notif__source-link:hover {
+  color: #e0f2fe;
+}
+
+.story-notif__source-pub {
+  color: var(--text-muted);
+}
+
+.story-notif__source-item {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.story-notif__origin-tag {
+  font-size: 9.5px;
+  font-weight: 600;
+  padding: 1px 6px;
+  border-radius: 999px;
+}
+
+.story-notif__origin-tag.is-external {
+  background: var(--accent-blue-bg);
+  border: 1px solid var(--accent-blue-border);
+  color: #bae6fd;
+}
+
+.story-notif__origin-tag.is-curated {
+  background: rgba(148, 163, 184, 0.1);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+}
+
+.story-notif__close-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: rgba(8, 10, 16, 0.6);
+  color: var(--text-secondary);
+  transition: all var(--transition-fast);
+}
+
+.story-notif__close-btn:hover {
+  color: var(--text-primary);
+  border-color: var(--border-strong);
+}
+
+.story-notif__time-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent-blue);
+  margin-bottom: 6px;
+}
+
+.story-notif__trigger-mode {
+  margin-left: auto;
+  font-family: var(--font-sans);
+  font-size: 10.5px;
+  color: var(--text-muted);
+}
+
+.story-notif__headline {
+  margin: 0 0 6px;
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.story-notif__summary {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #cbd5e1;
+}
+
+.story-notif__disclaimer {
+  margin: 8px 0 0;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  background: rgba(8, 10, 16, 0.55);
+  border: 1px solid var(--border-subtle);
+  font-size: 11.5px;
+  color: var(--text-secondary);
+}
+
+.story-notif__meta-row {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.story-notif__teams {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.story-notif__team-pill {
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.story-notif__team-pill.is-soul {
+  background: var(--accent-purple-bg);
+  border: 1px solid var(--accent-purple-border);
+  color: #e9d5ff;
+}
+
+.story-notif__team-pill.is-og {
+  background: var(--accent-blue-bg);
+  border: 1px solid var(--accent-blue-border);
+  color: #bae6fd;
+}
+
+.story-notif__expand-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--accent-blue-border);
+  background: linear-gradient(135deg, rgba(168, 85, 247, 0.2), rgba(56, 189, 248, 0.16));
+  color: #f8fafc;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all var(--transition-fast);
+}
+
+.story-notif__expand-btn:hover {
+  border-color: var(--accent-blue);
+  filter: brightness(1.08);
+}
+
+.story-notif__details {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.story-notif__details ul {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.story-notif__detail-footer {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.story-notif__source {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.story-notif__panel-link {
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--accent-blue);
+  text-decoration: underline;
+}
+
+.story-notif__panel-link:hover {
+  color: #e0f2fe;
+}

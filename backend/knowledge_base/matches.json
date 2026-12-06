@@ -1,0 +1,204 @@
+{
+  "schema_version": "1.0",
+  "matches": [
+    {
+      "match_id": "bgms-s5-gf-d1-m6",
+      "tournament_id": "bgms-s5-gf",
+      "tournament": "BGMS Season 5 Grand Finals",
+      "day": 1,
+      "match_number": 6,
+      "map": "Erangel",
+      "team_ids": [
+        "team-soul",
+        "orangutan"
+      ],
+      "featured_rivalry": "Jonny Compound Territorial Dispute (Rozhok vs School / Apartments)",
+      "video": {
+        "provider": "youtube",
+        "video_id": "KSiwWjIQy5U",
+        "segment_start_seconds": 17596,
+        "segment_end_seconds": 17874,
+        "segment_start_label": "4:53:16",
+        "segment_end_label": "4:57:54",
+        "video_analysis_disclaimer": "RivalIQ's AI companion answers from curated text knowledge only; it has not watched or analyzed raw video frames and does not invent timestamps."
+      }
+    },
+    {
+      "match_id": "bgmi-bmsd-2026-grand-finals",
+      "tournament_id": "bgmi-bmsd-2026",
+      "sport_id": "bgmi",
+      "match_label": "Grand Finals",
+      "tournament": "BMSD",
+      "stage": "BMSD",
+      "team_ids": [
+        "team-soul"
+      ],
+      "player_ids": [],
+      "duration_seconds": null,
+      "broadcast_info": null,
+      "video": null,
+      "created_at": "2026-12-05T07:10:08.526640+00:00"
+    },
+    {
+      "match_id": "bgmi-bmsd-gf-d3-m6",
+      "tournament_id": "bgmi-bmsd-grand-finals",
+      "sport_id": "bgmi",
+      "match_label": "Day 3 · Match 6",
+      "tournament": "Grand Finals",
+      "stage": "Grand Finals · Day 3 Match 6 (Match 18)",
+      "map": "Miramar",
+      "team_ids": [
+        "team-soul",
+        "nebula"
+      ],
+      "player_ids": [
+        "aadi",
+        "sid",
+        "ayogi",
+        "goblin"
+      ],
+      "duration_seconds": null,
+      "broadcast_info": "Krafton India Esports Day 3 stream (-FksRuHMPeM, 04:16:39–04:18:55); supporting match footage GrgVsdVK4J8&t=62s",
+      "video": {
+        "provider": "youtube",
+        "video_id": "-FksRuHMPeM",
+        "broadcast_url": "https://www.youtube.com/watch?v=-FksRuHMPeM",
+        "duration_seconds": null,
+        "segment_start_seconds": 15399,
+        "segment_end_seconds": 15535,
+        "segment_start_label": "4:16:39",
+        "segment_end_label": "4:18:55",
+        "video_analysis_disclaimer": null
+      },
+      "created_at": "2026-12-05T07:26:32.462418+00:00"
+    },
+    {
+      "match_id": "bgmi-miramar-pecado-rntx-vasista",
+      "tournament_id": "bgmi-curated-broadcasts",
+      "sport_id": "bgmi",
+      "match_label": "BGIS Group C Match 20 · Miramar - Pecado",
+      "tournament": "Curated Matchups",
+      "stage": "BGIS 2026 Week 2 Day 2 · Group C Match 20",
+      "map": "Miramar",
+      "team_ids": [
+        "revenant-xspark",
+        "vasista-esports"
+      ],
+      "player_ids": [
+        "ninjajod",
+        "tracegod",
+        "punkk",
+        "pain09"
+      ],
+      "duration_seconds": null,
+      "broadcast_info": "Configured segment 18:43–22:10 aligns with Group C Match 20 Pecado in PhoneOCEAN compilation (c5xux5UNTt0, 19:40 chapter); tCjaHQ4USgw is the 66s highlight clip of that Match 20 Pecado bathroom fight & emotes",
+      "video": {
+        "provider": "youtube",
+        "video_id": "tCjaHQ4USgw",
+        "broadcast_url": "https://www.youtube.com/watch?v=tCjaHQ4USgw",
+        "duration_seconds": null,
+        "segment_start_seconds": 1123,
+        "segment_end_seconds": 1330,
+        "segment_start_label": "18:43",
+        "segment_end_label": "22:10",
+        "video_analysis_disclaimer": null
+      },
+      "created_at": "2026-12-05T14:04:01.872261+00:00"
+    },
+    {
+      "match_id": "bgt-2024-test4-aus-ind",
+      "tournament_id": "bgt-2024-25",
+      "sport_id": "cricket",
+      "match_label": "Australia vs India — Boxing Day Test (Dec 26, 2024)",
+      "tournament": "4th Test (Boxing Day)",
+      "stage": "Day 1 · 10th Over (MCG)",
+      "map": null,
+      "team_ids": [
+        "team-cricket-aus",
+        "team-cricket-ind"
+      ],
+      "player_ids": [
+        "virat-kohli",
+        "sam-konstas",
+        "ricky-ponting"
+      ],
+      "duration_seconds": 88,
+      "broadcast_info": "Official Cricket Australia (cricket.com.au) highlight clip, Dec 26, 2024",
+      "video": {
+        "provider": "youtube",
+        "video_id": "LHg0IhDh82s",
+        "broadcast_url": "https://www.youtube.com/watch?v=LHg0IhDh82s",
+        "duration_seconds": 88,
+        "segment_start_seconds": 0,
+        "segment_end_seconds": 88,
+        "segment_start_label": "0:00",
+        "segment_end_label": "1:28",
+        "video_analysis_disclaimer": null
+      },
+      "created_at": "2026-12-06T06:47:10.851812+00:00"
+    },
+    {
+      "match_id": "ipl-2023-m43-rcb-lsg",
+      "tournament_id": "ipl-2023",
+      "sport_id": "cricket",
+      "match_label": "Royal Challengers Bangalore vs Lucknow Super Giants — Match 43 (May 1, 2023)",
+      "tournament": "Match 43 · Ekana Stadium, Lucknow",
+      "stage": "Match 43 · Lucknow",
+      "map": null,
+      "team_ids": [
+        "team-ipl-rcb",
+        "team-ipl-lsg"
+      ],
+      "player_ids": [
+        "virat-kohli",
+        "gautam-gambhir",
+        "naveen-ul-haq"
+      ],
+      "duration_seconds": 217,
+      "broadcast_info": "Ekana Stadium May 1, 2023 post-match handshake & confrontation footage (Kj6WxGocFrY, 01:12–03:37)",
+      "video": {
+        "provider": "youtube",
+        "video_id": "Kj6WxGocFrY",
+        "broadcast_url": "https://www.youtube.com/watch?v=Kj6WxGocFrY",
+        "duration_seconds": 217,
+        "segment_start_seconds": 72,
+        "segment_end_seconds": 217,
+        "segment_start_label": "1:12",
+        "segment_end_label": "3:37",
+        "video_analysis_disclaimer": null
+      },
+      "created_at": "2026-12-06T07:42:42.690734+00:00"
+    },
+    {
+      "match_id": "ipl-2014-m27-mi-rcb",
+      "tournament_id": "ipl-2014",
+      "sport_id": "cricket",
+      "match_label": "Mumbai Indians vs Royal Challengers Bangalore — Match 27 (May 6, 2014)",
+      "tournament": "Match 27 · Wankhede Stadium, Mumbai",
+      "stage": "Match 27 · 17th Over (Wankhede)",
+      "map": null,
+      "team_ids": [
+        "team-ipl-mi",
+        "team-ipl-rcb"
+      ],
+      "player_ids": [
+        "mitchell-starc",
+        "kieron-pollard"
+      ],
+      "duration_seconds": 184,
+      "broadcast_info": "IPL 2014 Match 27 Wankhede broadcast sequence (57mwFqwQWTA, 01:04–02:22)",
+      "video": {
+        "provider": "youtube",
+        "video_id": "57mwFqwQWTA",
+        "broadcast_url": "https://www.youtube.com/watch?v=57mwFqwQWTA",
+        "duration_seconds": 184,
+        "segment_start_seconds": 64,
+        "segment_end_seconds": 142,
+        "segment_start_label": "1:04",
+        "segment_end_label": "2:22",
+        "video_analysis_disclaimer": null
+      },
+      "created_at": "2026-12-06T07:42:42.855520+00:00"
+    }
+  ]
+}

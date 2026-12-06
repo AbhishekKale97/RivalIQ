@@ -1,0 +1,39 @@
+{
+  "teams": [
+    {
+      "id": "team-soul",
+      "name": "Team SouL",
+      "shortTag": "SouL",
+      "accent": "#a855f7",
+      "erangelDropZone": "School / Apartments",
+      "contestedZone": "Jonny Compound",
+      "playersReferenced": [
+        {
+          "ign": "Goblin",
+          "context": "Eliminated by OG's Atanki at Jonny Compound during the reported Day 1 final-match confrontation."
+        }
+      ],
+      "storySummary": "Team SouL's School/Apartments landing area borders Jonny Compound. Following public discussion around the drop dispute, Team SouL posted \"Gunday\", which became part of the community conversation around the rivalry."
+    },
+    {
+      "id": "orangutan",
+      "name": "Orangutan",
+      "shortTag": "OG",
+      "accent": "#38bdf8",
+      "erangelDropZone": "Rozhok",
+      "contestedZone": "Jonny Compound",
+      "playersReferenced": [
+        {
+          "ign": "Aaru",
+          "roleNote": "Captain",
+          "context": "Discussed the drop dispute in a livestream titled \"Team Soul Just Shut Up\" and proposed an informal territorial understanding involving Rozhok, Jonny Compound, School, and Apartments."
+        },
+        {
+          "ign": "Atanki",
+          "context": "Eliminated Team SouL's Goblin at Jonny Compound during the reported Day 1 final-match confrontation."
+        }
+      ],
+      "storySummary": "Orangutan's Rozhok drop borders Jonny Compound. Captain Aaru publicly addressed the territorial tension and floated an informal understanding (not an official tournament agreement) before the Day 1 Match 6 clash."
+    }
+  ]
+}

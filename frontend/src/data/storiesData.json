@@ -1,0 +1,121 @@
+{
+  "panelTitle": "The Story Behind This Fight",
+  "panelSubtitle": "Verified background context separating reported events from attributed claims.",
+  "classificationLegend": [
+    {
+      "type": "reported_fact",
+      "label": "Reported Fact",
+      "description": "Publicly documented match occurrence, stream title, or published post."
+    },
+    {
+      "type": "attributed_claim",
+      "label": "Attributed Claim / Proposal",
+      "description": "Statement or informal proposal attributed to a player or team representative."
+    },
+    {
+      "type": "clarification",
+      "label": "Rule Clarification",
+      "description": "Important boundary distinguishing informal proposals from official tournament rules."
+    }
+  ],
+  "storyItems": [
+    {
+      "id": "drop-dispute-origin",
+      "order": 1,
+      "category": "Drop-Location Dispute",
+      "classification": "reported_fact",
+      "classificationLabel": "Reported Context",
+      "title": "Rozhok vs School/Apartments overlap at Jonny Compound",
+      "summary": "Orangutan's Rozhok landing area and Team SouL's School/Apartments area were central to a dispute around Jonny Compound.",
+      "details": "Because Jonny Compound sits between Rozhok and the School/Apartments sector on Erangel, both squads' early-game looting routes and map control converged on the same compound.",
+      "teams": ["Team SouL", "Orangutan"],
+      "locations": ["Rozhok", "Jonny Compound", "School", "Apartments"]
+    },
+    {
+      "id": "aaru-livestream",
+      "order": 2,
+      "category": "Livestream Statement",
+      "classification": "attributed_claim",
+      "classificationLabel": "Attributed Statement",
+      "title": "Aaru addressed the dispute in \"Team Soul Just Shut Up\"",
+      "summary": "Orangutan captain Aaru discussed the territorial dispute publicly in a livestream titled \"Team Soul Just Shut Up\".",
+      "details": "During the stream, Aaru spoke directly about the ongoing drop-location tension with Team SouL and shared Orangutan's perspective on the disputed area.",
+      "teams": ["Orangutan", "Team SouL"],
+      "speaker": "Aaru (Orangutan Captain)"
+    },
+    {
+      "id": "ceasefire-proposal",
+      "order": 3,
+      "category": "Informal Understanding",
+      "classification": "attributed_claim",
+      "classificationLabel": "Attributed Proposal",
+      "title": "Informal territorial understanding proposed by Aaru",
+      "summary": "Aaru proposed an informal territorial understanding involving Rozhok, Jonny Compound, School and Apartments.",
+      "details": "The proposal outlined an informal division of surrounding drop areas so early-game clashes around Jonny Compound would not escalate unchecked.",
+      "teams": ["Orangutan", "Team SouL"],
+      "speaker": "Aaru (Orangutan Captain)"
+    },
+    {
+      "id": "not-official-agreement",
+      "order": 4,
+      "category": "Tournament Governance",
+      "classification": "clarification",
+      "classificationLabel": "Clarification",
+      "title": "Proposal was not an official tournament agreement",
+      "summary": "This was an informal proposal discussed by Aaru, not an official tournament rule or binding agreement enforced by organizers.",
+      "details": "In BGMI competitive play, drop zones are contested freely on the map unless specifically governed by tournament rulebooks. No official tournament agreement restricted Jonny Compound.",
+      "teams": ["Team SouL", "Orangutan"]
+    },
+    {
+      "id": "soul-gunday-post",
+      "order": 5,
+      "category": "Community Discussion",
+      "classification": "reported_fact",
+      "classificationLabel": "Reported Public Post",
+      "title": "Team SouL posted \"Gunday\"",
+      "summary": "Team SouL subsequently posted \"Gunday\", which became part of the wider community discussion surrounding the rivalry.",
+      "details": "Fans and observers linked the post directly to the ongoing SouL vs Orangutan back-and-forth, amplifying anticipation ahead of Grand Finals confrontations.",
+      "teams": ["Team SouL", "Orangutan"]
+    },
+    {
+      "id": "day1-atanki-goblin",
+      "order": 6,
+      "category": "Match Confrontation",
+      "classification": "reported_fact",
+      "classificationLabel": "Reported Match Event",
+      "title": "Atanki eliminated Goblin at Jonny Compound (Day 1, Match 6)",
+      "summary": "During the reported Day 1 final-match confrontation, Orangutan's Atanki eliminated Team SouL's Goblin at Jonny Compound.",
+      "details": "This encounter carried heightened weight for viewers because it took place at the exact compound central to the pre-match territorial dispute.",
+      "teams": ["Orangutan", "Team SouL"],
+      "players": ["Atanki", "Goblin"],
+      "locations": ["Jonny Compound"]
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-jonny-compound",
+      "badge": "WHY THIS FIGHT MATTERS",
+      "category": "Territorial Rivalry",
+      "teams": ["Team SouL", "Orangutan"],
+      "headline": "Jonny Compound is the flashpoint of the SouL vs OG drop dispute.",
+      "shortExplanation": "Jonny Compound has been at the center of the SouL vs OG territorial dispute. This encounter carries context beyond a normal compound fight.",
+      "expandedDetails": [
+        "Orangutan's Rozhok drop and Team SouL's School/Apartments drop converge right around Jonny Compound on Erangel.",
+        "Before the Day 1 Grand Finals clash, OG captain Aaru discussed the dispute on a livestream titled \"Team Soul Just Shut Up\" and floated an informal territorial understanding (not an official tournament rule).",
+        "Team SouL also posted \"Gunday\", fueling community discussion before OG's Atanki eliminated SouL's Goblin at Jonny Compound during the Day 1 final match."
+      ]
+    },
+    {
+      "id": "notif-informal-proposal",
+      "badge": "CONTEXT CHECK",
+      "category": "Attributed Proposal vs Official Rules",
+      "teams": ["Orangutan", "Team SouL"],
+      "headline": "Aaru's territorial understanding was an informal proposal, not an official agreement.",
+      "shortExplanation": "Understanding the difference between informal drop-zone talks and tournament rules clarifies why Jonny Compound remained contested in Match 6.",
+      "expandedDetails": [
+        "Attributed claim/proposal: Aaru publicly outlined an informal territorial understanding involving Rozhok, Jonny Compound, School, and Apartments.",
+        "Clarification: There was no official tournament-enforced lock on Jonny Compound, leaving the compound actively contested in the BGMS Season 5 Grand Finals."
+      ]
+    }
+  ]
+}

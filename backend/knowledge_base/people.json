@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0",
+  "people": [
+    {
+      "person_id": "aaru",
+      "name": "Aaru",
+      "associated_teams": ["orangutan"],
+      "sport_id": "bgmi",
+      "role": "Captain",
+      "aliases": ["Aaru", "OG Aaru", "Aaru Gaming", "OGAaru"]
+    },
+    {
+      "person_id": "atanki",
+      "name": "Atanki",
+      "associated_teams": ["orangutan"],
+      "sport_id": "bgmi",
+      "aliases": ["Atanki", "OG Atanki", "Attanki", "OGAttanki"]
+    },
+    {
+      "person_id": "goblin",
+      "name": "Goblin",
+      "associated_teams": ["team-soul"],
+      "sport_id": "bgmi",
+      "aliases": ["Goblin", "SouL Goblin"]
+    },
+    {
+      "person_id": "nakul",
+      "name": "NakuL",
+      "associated_teams": ["team-soul"],
+      "sport_id": "bgmi",
+      "role": "Captain / IGL",
+      "aliases": ["NakuL", "SouLNakuL"]
+    },
+    {
+      "person_id": "akop",
+      "name": "AK / AKop",
+      "associated_teams": ["orangutan"],
+      "sport_id": "bgmi",
+      "role": "Player",
+      "aliases": ["AK", "AKop", "AK / AKop"]
+    },
+    {
+      "person_id": "wizzgod",
+      "name": "WizzGOD",
+      "associated_teams": ["orangutan"],
+      "sport_id": "bgmi",
+      "role": "Player",
+      "aliases": ["WizzGOD"]
+    },
+    {
+      "person_id": "aadi",
+      "name": "Aditya Dawar",
+      "associated_teams": ["nebula"],
+      "sport_id": "bgmi",
+      "role": "Captain / IGL",
+      "aliases": ["Aadi", "Aditya Dawar"]
+    },
+    {
+      "person_id": "sid",
+      "name": "Siddhant \"Sid\" Joshi",
+      "associated_teams": ["team-soul"],
+      "sport_id": "bgmi",
+      "role": "Team Manager",
+      "aliases": ["Sid", "Siddhant Joshi", "SouL Sid"]
+    },
+    {
+      "person_id": "ayogi",
+      "name": "Ayogi",
+      "associated_teams": ["team-soul"],
+      "sport_id": "bgmi",
+      "role": "Coach",
+      "aliases": ["Ayogi", "SouL Ayogi"]
+    },
+    {
+      "person_id": "ninjajod",
+      "name": "NinjaJOD",
+      "associated_teams": ["revenant-xspark"],
+      "sport_id": "bgmi",
+      "role": "Player",
+      "aliases": ["NinjaJOD", "iQOORNTXNinja"]
+    },
+    {
+      "person_id": "tracegod",
+      "name": "TraceGod",
+      "associated_teams": ["revenant-xspark"],
+      "sport_id": "bgmi",
+      "role": "Player",
+      "aliases": ["TraceGod", "iQOORNTXTrace", "RNTX Trace"]
+    },
+    {
+      "person_id": "punkk",
+      "name": "Punkk",
+      "associated_teams": ["revenant-xspark"],
+      "sport_id": "bgmi",
+      "role": "Player",
+      "aliases": ["Punkk", "Punk", "iQOORNTXPunkk", "RNTX Punkk"]
+    },
+    {
+      "person_id": "pain09",
+      "name": "Pain09",
+      "associated_teams": ["revenant-xspark"],
+      "sport_id": "bgmi",
+      "role": "Player",
+      "aliases": ["Pain09", "iQOORNTXPain09", "RNTX Pain09"]
+    },
+    {
+      "person_id": "virat-kohli",
+      "name": "Virat Kohli",
+      "associated_teams": ["team-cricket-ind", "team-ipl-rcb"],
+      "sport_id": "cricket",
+      "role": "Batter",
+      "aliases": ["Virat Kohli", "Kohli"]
+    },
+    {
+      "person_id": "kesrick-williams",
+      "name": "Kesrick Williams",
+      "associated_teams": ["team-cricket-wi"],
+      "sport_id": "cricket",
+      "role": "Fast Bowler",
+      "aliases": ["Kesrick Williams", "Williams"]
+    },
+    {
+      "person_id": "gautam-gambhir",
+      "name": "Gautam Gambhir",
+      "associated_teams": ["team-ipl-lsg"],
+      "sport_id": "cricket",
+      "role": "Mentor (LSG, IPL 2023)",
+      "aliases": ["Gautam Gambhir", "Gambhir"]
+    },
+    {
+      "person_id": "naveen-ul-haq",
+      "name": "Naveen-ul-Haq",
+      "associated_teams": ["team-ipl-lsg"],
+      "sport_id": "cricket",
+      "role": "Fast Bowler",
+      "aliases": ["Naveen-ul-Haq", "Naveen"]
+    },
+    {
+      "person_id": "sam-konstas",
+      "name": "Sam Konstas",
+      "associated_teams": ["team-cricket-aus"],
+      "sport_id": "cricket",
+      "role": "Opening Batter",
+      "aliases": ["Sam Konstas", "Konstas"]
+    },
+    {
+      "person_id": "ricky-ponting",
+      "name": "Ricky Ponting",
+      "associated_teams": ["team-cricket-aus"],
+      "sport_id": "cricket",
+      "role": "Broadcaster / Former Australia Captain",
+      "aliases": ["Ricky Ponting", "Ponting"]
+    },
+    {
+      "person_id": "mitchell-starc",
+      "name": "Mitchell Starc",
+      "associated_teams": ["team-ipl-rcb", "team-cricket-aus"],
+      "sport_id": "cricket",
+      "role": "Fast Bowler",
+      "aliases": ["Mitchell Starc", "Starc"]
+    },
+    {
+      "person_id": "kieron-pollard",
+      "name": "Kieron Pollard",
+      "associated_teams": ["team-ipl-mi", "team-cricket-wi"],
+      "sport_id": "cricket",
+      "role": "All-Rounder",
+      "aliases": ["Kieron Pollard", "Pollard"]
+    }
+  ]
+}

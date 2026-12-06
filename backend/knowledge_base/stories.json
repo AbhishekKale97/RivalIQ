@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "suggested_questions": [
+    "What was Aaru's ceasefire proposal?",
+    "Why were SouL and OG fighting over Jonny Compound?",
+    "Why was Atanki eliminating Goblin significant?",
+    "What is the history behind the SouL vs OG rivalry?"
+  ],
+  "stories": [
+    {
+      "story_id": "bgms-s5-match-context",
+      "tournament_id": "bgms-s5-gf",
+      "match_id": "bgms-s5-gf-d1-m6",
+      "teams": ["Team SouL", "Orangutan"],
+      "title": "BGMS Season 5 Grand Finals — Day 1, Match 6 (Erangel)",
+      "category": "Tournament Context",
+      "claim_type": "reported_fact",
+      "status_label": "Reported Match Metadata",
+      "summary": "The featured matchup is Team SouL vs Orangutan in BGMS Season 5 Grand Finals, Day 1, Match 6 on Erangel.",
+      "details": "The available YouTube broadcast segment (video ID KSiwWjIQy5U) spans from 4:53:16 (17596s) to 4:57:54 (17874s). No individual player elimination timestamps are claimed or inferred.",
+      "keywords": ["bgms", "season 5", "grand finals", "day 1", "match 6", "erangel", "tournament", "map", "video", "segment"],
+      "source": {
+        "title": "BGMS Season 5 Grand Finals Day 1 Match 6 Broadcast Metadata",
+        "origin": "Tournament Schedule & Broadcast Segment Index"
+      }
+    },
+    {
+      "story_id": "jonny-compound-dispute",
+      "tournament_id": "bgms-s5-gf",
+      "match_id": "bgms-s5-gf-d1-m6",
+      "teams": ["Team SouL", "Orangutan"],
+      "title": "Jonny Compound Territorial Dispute (Rozhok vs School/Apartments)",
+      "category": "Rivalry Context",
+      "claim_type": "reported_fact",
+      "status_label": "Reported Context",
+      "summary": "Orangutan's Rozhok landing area and Team SouL's School/Apartments area were central to a territorial dispute around Jonny Compound.",
+      "details": "Jonny Compound sits between Rozhok (Orangutan's drop area) and School/Apartments (Team SouL's drop area) on Erangel. Because both squads' early-game looting routes and map control border Jonny Compound, contesting or holding it directly affects early rotation safety and territory.",
+      "keywords": ["jonny compound", "rozhok", "school", "apartments", "drop", "landing", "territory", "territorial", "dispute", "important", "og", "orangutan", "soul", "fighting", "why", "history", "rivalry", "backstory"],
+      "source": {
+        "title": "Erangel Drop-Zone Rivalry Context (Rozhok vs School/Apartments)",
+        "origin": "RivalIQ Curated BGMS Season 5 Knowledge Base"
+      }
+    },
+    {
+      "story_id": "aaru-livestream-perspective",
+      "tournament_id": "bgms-s5-gf",
+      "match_id": "bgms-s5-gf-d1-m6",
+      "teams": ["Orangutan", "Team SouL"],
+      "title": "Aaru's Livestream Discussion (\"Team Soul Just Shut Up\")",
+      "category": "Attributed Perspective",
+      "claim_type": "attributed_claim",
+      "status_label": "Attributed Statement",
+      "summary": "Orangutan captain Aaru discussed the Jonny Compound dispute publicly in a livestream titled \"Team Soul Just Shut Up\".",
+      "details": "In that livestream, Aaru presented Orangutan's perspective on the ongoing drop-zone tension with Team SouL around Rozhok and Jonny Compound. These statements represent Aaru's attributed viewpoint rather than an official tournament ruling.",
+      "keywords": ["aaru", "livestream", "stream", "shut up", "perspective", "captain", "orangutan", "og"],
+      "source": {
+        "title": "Aaru Livestream — \"Team Soul Just Shut Up\"",
+        "origin": "Public Livestream Title & Attributed Player Perspective"
+      }
+    },
+    {
+      "story_id": "aaru-informal-proposal",
+      "tournament_id": "bgms-s5-gf",
+      "match_id": "bgms-s5-gf-d1-m6",
+      "teams": ["Orangutan", "Team SouL"],
+      "title": "Aaru's Informal Ceasefire / Territorial Understanding Proposal",
+      "category": "Attributed Proposal",
+      "claim_type": "attributed_proposal",
+      "status_label": "Attributed Proposal (Not Official Rule)",
+      "summary": "Aaru proposed an informal territorial understanding involving Rozhok, Jonny Compound, School, and Apartments.",
+      "details": "Attributed to Orangutan captain Aaru during his livestream discussion, the proposal outlined an informal understanding covering Rozhok, Jonny Compound, School, and Apartments. Importantly, this was only an informal proposal—not an official tournament agreement or rule enforced by BGMS Season 5 organizers.",
+      "keywords": ["ceasefire", "proposal", "understanding", "agreement", "official", "rule", "aaru", "rozhok", "jonny compound", "school", "apartments"],
+      "source": {
+        "title": "Aaru Informal Territorial Proposal & Tournament Clarification",
+        "origin": "Attributed Livestream Proposal / BGMS Governance Note"
+      }
+    },
+    {
+      "story_id": "soul-gunday-post",
+      "tournament_id": "bgms-s5-gf",
+      "match_id": "bgms-s5-gf-d1-m6",
+      "teams": ["Team SouL", "Orangutan"],
+      "title": "Team SouL's \"Gunday\" Social-Media Post",
+      "category": "Community Discussion",
+      "claim_type": "reported_fact",
+      "status_label": "Reported Public Post",
+      "summary": "Team SouL subsequently posted \"Gunday\", which became part of the community discussion around the rivalry.",
+      "details": "Following the public drop-dispute discussion, Team SouL published a social-media post titled \"Gunday\". Fans and commentators connected the post to the ongoing SouL vs Orangutan tension ahead of their Grand Finals encounters.",
+      "keywords": ["gunday", "post", "social", "media", "soul", "community", "discussion", "reply", "response"],
+      "source": {
+        "title": "Team SouL Social Media Post — \"Gunday\"",
+        "origin": "Reported Public Social Media Post"
+      }
+    },
+    {
+      "story_id": "atanki-goblin-confrontation",
+      "tournament_id": "bgms-s5-gf",
+      "match_id": "bgms-s5-gf-d1-m6",
+      "teams": ["Orangutan", "Team SouL"],
+      "title": "Reported Atanki vs Goblin Confrontation at Jonny Compound",
+      "category": "Match Event",
+      "claim_type": "reported_fact",
+      "status_label": "Reported Match Confrontation",
+      "summary": "During the reported Day 1 final-match confrontation, Orangutan's Atanki eliminated Team SouL's Goblin at Jonny Compound.",
+      "details": "In BGMS Season 5 Grand Finals Day 1, Match 6 on Erangel, OG's Atanki eliminated SouL's Goblin at Jonny Compound. No exact in-game timestamp or invented dialogue is claimed for this elimination.",
+      "keywords": ["atanki", "goblin", "eliminated", "eliminating", "elimination", "kill", "fight", "confrontation", "jonny compound", "day 1", "match 6", "what happened", "significant", "significance", "matters"],
+      "source": {
+        "title": "BGMS Season 5 Grand Finals Day 1 Match 6 — Reported Confrontation",
+        "origin": "Reported Match Outcome Summary"
+      }
+    }
+  ]
+}

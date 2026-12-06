@@ -1,0 +1,228 @@
+{
+  "schema_version": "1.0",
+  "encounters": [
+    {
+      "encounter_id": "enc-bgms-s5-gf-d1-m6-jonny-compound",
+      "sport_id": "bgmi",
+      "tournament_id": "bgms-s5-gf",
+      "tournament_name": "BGMS Season 5 Grand Finals",
+      "match_id": "bgms-s5-gf-d1-m6",
+      "match_label": "Day 1 · Match 6 · Erangel",
+      "involved_teams": [
+        "team-soul",
+        "orangutan"
+      ],
+      "involved_players": [
+        "atanki",
+        "goblin"
+      ],
+      "timestamp": "4:53:16 - 4:57:54 (Broadcast Segment)",
+      "timestamp_seconds": 17596,
+      "end_timestamp_seconds": 17874,
+      "timestamp_label": "4:53:16",
+      "is_curated_manual_timestamp": true,
+      "related_incident_ids": [
+        "inc-bgms-s5-match-context",
+        "inc-jonny-compound-dispute",
+        "inc-aaru-livestream-perspective",
+        "inc-aaru-informal-proposal",
+        "inc-soul-gunday-post",
+        "inc-atanki-goblin-confrontation"
+      ]
+    },
+    {
+      "encounter_id": "enc-bgmi-bmsd-gf-d3-m6-soul-nebula",
+      "sport_id": "bgmi",
+      "match_id": "bgmi-bmsd-gf-d3-m6",
+      "tournament_id": "bgmi-bmsd-grand-finals",
+      "tournament_name": "Grand Finals",
+      "match_label": "Day 3 · Match 6",
+      "involved_teams": [
+        "team-soul",
+        "nebula"
+      ],
+      "involved_players": [
+        "aadi",
+        "sid",
+        "ayogi",
+        "goblin"
+      ],
+      "timestamp": "04:16:39 - 4:18:55",
+      "timestamp_seconds": 15399,
+      "end_timestamp_seconds": 15535,
+      "timestamp_label": "04:16:39",
+      "is_curated_manual_timestamp": true,
+      "timestamp_origin": "manual_curated",
+      "related_incident_ids": [
+        "inc-bmsd-2026-final-match-targeting",
+        "inc-bmsd-2026-aadi-poaching-allegation",
+        "inc-bmsd-2026-sid-poaching-response"
+      ],
+      "source_ids": [
+        "src-bmsd-gf-d3-m6-video",
+        "src-talkesport-aadi-poaching",
+        "src-talkesport-aadi-sid-video",
+        "src-jodemo-soul-nebula-clip",
+        "src-whitemarket-aadi",
+        "src-liquipedia-bmsd"
+      ],
+      "curation_status": "approved",
+      "no_story_reason": null,
+      "review_notes": "Approved with TalkEsport (article & VUP5cDcgTW0), Krafton Day 3 broadcast (-FksRuHMPeM), JODEMO clip (GrgVsdVK4J8&t=62s), Aadi allegations, and Sid response.",
+      "reviewed_at": "2026-12-06T07:11:06.694547+00:00",
+      "created_at": "2026-12-05T07:26:32.513655+00:00"
+    },
+    {
+      "encounter_id": "enc-bgmi-miramar-pecado-rntx-vasista-1183",
+      "sport_id": "bgmi",
+      "match_id": "bgmi-miramar-pecado-rntx-vasista",
+      "tournament_id": "bgmi-curated-broadcasts",
+      "tournament_name": "Curated Matchups",
+      "match_label": "BGIS Group C Match 20 · Miramar - Pecado",
+      "involved_teams": [
+        "revenant-xspark",
+        "vasista-esports"
+      ],
+      "involved_players": [
+        "ninjajod",
+        "tracegod",
+        "punkk",
+        "pain09"
+      ],
+      "timestamp": "18:43 - 22:10",
+      "timestamp_seconds": 1123,
+      "end_timestamp_seconds": 1330,
+      "timestamp_label": "18:43",
+      "is_curated_manual_timestamp": true,
+      "timestamp_origin": "manual_curated",
+      "related_incident_ids": [
+        "inc-rntx-vasista-bgis-pecado-banter",
+        "inc-rntx-vasista-pecado-rivalry"
+      ],
+      "source_ids": [
+        "src-rntx-vasista-pecado-video",
+        "src-phoneocean-bgis",
+        "src-gamezo-welcome-pecado",
+        "src-talkesport-bmps-drops",
+        "src-fossbytes-bmps"
+      ],
+      "curation_status": "approved",
+      "no_story_reason": null,
+      "review_notes": "Approved with BGIS 2026 Week 2 Day 2 Group C Match 20 verification, Vegeta highlight (tCjaHQ4USgw), PhoneOCEAN compilation (c5xux5UNTt0), Gamezo clip (eOKkzmk7PiU), and BMPS sources.",
+      "reviewed_at": "2026-12-06T07:11:06.772721+00:00",
+      "created_at": "2026-12-05T14:04:01.912750+00:00"
+    },
+    {
+      "encounter_id": "enc-cricket-2024-bgt-kohli-konstas",
+      "sport_id": "cricket",
+      "match_id": "bgt-2024-test4-aus-ind",
+      "tournament_id": "bgt-2024-25",
+      "tournament_name": "4th Test (Boxing Day)",
+      "match_label": "Australia vs India — Boxing Day Test (Dec 26, 2024)",
+      "involved_teams": [
+        "team-cricket-aus",
+        "team-cricket-ind"
+      ],
+      "involved_players": [
+        "virat-kohli",
+        "sam-konstas",
+        "ricky-ponting"
+      ],
+      "timestamp": "0:02 - 0:21",
+      "timestamp_seconds": 2,
+      "end_timestamp_seconds": 21,
+      "timestamp_label": "0:02",
+      "is_curated_manual_timestamp": true,
+      "timestamp_origin": "manual_curated",
+      "related_incident_ids": [
+        "inc-cricket-kohli-konstas-boxing-day"
+      ],
+      "source_ids": [
+        "src-ca-kohli-konstas-video",
+        "src-icc-konstas",
+        "src-guardian-konstas"
+      ],
+      "curation_status": "approved",
+      "no_story_reason": null,
+      "review_notes": null,
+      "reviewed_at": "2026-12-06T08:13:25.103941+00:00",
+      "created_at": "2026-12-06T06:47:10.919050+00:00"
+    },
+    {
+      "encounter_id": "enc-ipl-2023-m43-rcb-lsg",
+      "sport_id": "cricket",
+      "match_id": "ipl-2023-m43-rcb-lsg",
+      "tournament_id": "ipl-2023",
+      "tournament_name": "Match 43 · Ekana Stadium, Lucknow",
+      "match_label": "Royal Challengers Bangalore vs Lucknow Super Giants — Match 43 (May 1, 2023)",
+      "involved_teams": [
+        "team-ipl-rcb",
+        "team-ipl-lsg"
+      ],
+      "involved_players": [
+        "virat-kohli",
+        "gautam-gambhir",
+        "naveen-ul-haq"
+      ],
+      "timestamp": "01:14 - 3:28",
+      "timestamp_seconds": 74,
+      "end_timestamp_seconds": 208,
+      "timestamp_label": "01:14",
+      "is_curated_manual_timestamp": true,
+      "timestamp_origin": "manual_curated",
+      "related_incident_ids": [
+        "inc-ipl-2023-kohli-gambhir-naveen"
+      ],
+      "source_ids": [
+        "src-kunal-rcb-lsg-stadium-video",
+        "src-wisden-ipl2023-seq",
+        "src-wisden-ipl2023-vid",
+        "src-ie-ipl2023",
+        "src-ht-ipl2023",
+        "src-toi-ipl2023",
+        "src-iplt20-rcb-lsg-2023-video"
+      ],
+      "curation_status": "approved",
+      "no_story_reason": null,
+      "review_notes": "Approved IPL 2023 Match 43 Ekana Stadium footage (01:14-03:28) with Wisden, IE, HT, TOI, and IPL archive links.",
+      "reviewed_at": "2026-12-06T07:42:42.966298+00:00",
+      "created_at": "2026-12-06T07:42:42.752292+00:00"
+    },
+    {
+      "encounter_id": "enc-ipl-2014-m27-mi-rcb",
+      "sport_id": "cricket",
+      "match_id": "ipl-2014-m27-mi-rcb",
+      "tournament_id": "ipl-2014",
+      "tournament_name": "Match 27 · Wankhede Stadium, Mumbai",
+      "match_label": "Mumbai Indians vs Royal Challengers Bangalore — Match 27 (May 6, 2014)",
+      "involved_teams": [
+        "team-ipl-mi",
+        "team-ipl-rcb"
+      ],
+      "involved_players": [
+        "mitchell-starc",
+        "kieron-pollard"
+      ],
+      "timestamp": "01:04 - 1:54",
+      "timestamp_seconds": 64,
+      "end_timestamp_seconds": 114,
+      "timestamp_label": "01:04",
+      "is_curated_manual_timestamp": true,
+      "timestamp_origin": "manual_curated",
+      "related_incident_ids": [
+        "inc-ipl-2014-starc-pollard-wankhede"
+      ],
+      "source_ids": [
+        "src-maxframes-starc-pollard-video",
+        "src-ca-starc-pollard-report",
+        "src-ca-starc-pollard-penalties",
+        "src-toi-starc-pollard"
+      ],
+      "curation_status": "approved",
+      "no_story_reason": null,
+      "review_notes": "Approved IPL 2014 Match 27 Wankhede 17th-over Starc-Pollard clip (01:04-01:54) with Cricket Australia and TOI reports.",
+      "reviewed_at": "2026-12-06T07:42:43.016922+00:00",
+      "created_at": "2026-12-06T07:42:42.905875+00:00"
+    }
+  ]
+}

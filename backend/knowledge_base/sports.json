@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "sports": [
+    {
+      "sport_id": "bgmi",
+      "name": "BGMI (Battlegrounds Mobile India)",
+      "category": "esports"
+    },
+    {
+      "sport_id": "cricket",
+      "name": "Cricket",
+      "category": "traditional_sports"
+    }
+  ]
+}

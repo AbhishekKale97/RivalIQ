@@ -1,0 +1,41 @@
+{
+  "matchId": "bgms-s5-gf-d1-m6",
+  "sportId": "bgmi",
+  "sportName": "BGMI",
+  "esportsTitle": "BGMI Esports",
+  "tournament": "BGMS Season 5",
+  "stage": "BGMS Season 5 Grand Finals",
+  "day": 1,
+  "matchNumber": 6,
+  "map": "Erangel",
+  "contestedLocation": "Jonny Compound",
+  "rivalryTitle": "Rozhok vs School / Apartments Drop Dispute",
+  "video": {
+    "provider": "youtube",
+    "videoId": "KSiwWjIQy5U",
+    "watchUrl": "https://www.youtube.com/watch?v=KSiwWjIQy5U",
+    "defaultStartSeconds": 17596,
+    "defaultEndSeconds": 17874,
+    "defaultStartLabel": "4:53:16",
+    "defaultEndLabel": "4:57:54",
+    "verificationNote": "Segment bounds (4:53:16 to 4:57:54) cover the available broadcast window. Individual in-game elimination timestamps are not auto-detected or inferred."
+  },
+  "teams": {
+    "left": {
+      "id": "team-soul",
+      "name": "Team SouL",
+      "shortName": "SouL",
+      "accent": "#a855f7",
+      "dropZone": "School / Apartments",
+      "notablePlayersInStory": ["Goblin"]
+    },
+    "right": {
+      "id": "orangutan",
+      "name": "Orangutan",
+      "shortName": "OG",
+      "accent": "#38bdf8",
+      "dropZone": "Rozhok",
+      "notablePlayersInStory": ["Aaru", "Atanki"]
+    }
+  }
+}

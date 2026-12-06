@@ -1,0 +1,347 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "source_id": "src-bgms-s5-broadcast-video",
+      "source_type": "tournament_broadcast",
+      "source_origin": "original_external",
+      "publisher": "YouTube (BGMS Season 5 Broadcast)",
+      "title": "BGMS Season 5 Grand Finals Day 1 Match 6 Broadcast Segment (4:53:16 - 4:57:54)",
+      "url": "https://www.youtube.com/watch?v=KSiwWjIQy5U",
+      "publication_date": null
+    },
+    {
+      "source_id": "src-jonny-compound-context",
+      "source_type": "curated_context",
+      "source_origin": "curated_summary",
+      "publisher": "RivalIQ Curated Context (Original URL unavailable)",
+      "title": "Curated Summary: Erangel Drop-Zone Context (Rozhok vs School/Apartments)",
+      "url": null,
+      "publication_date": null
+    },
+    {
+      "source_id": "src-aaru-livestream",
+      "source_type": "curated_context",
+      "source_origin": "curated_summary",
+      "publisher": "RivalIQ Curated Context (Original URL unavailable)",
+      "title": "Curated Summary: Aaru Livestream (\"Team Soul Just Shut Up\")",
+      "url": null,
+      "publication_date": null
+    },
+    {
+      "source_id": "src-aaru-informal-proposal",
+      "source_type": "curated_context",
+      "source_origin": "curated_summary",
+      "publisher": "RivalIQ Curated Context (Original URL unavailable)",
+      "title": "Curated Summary: Aaru's Informal Territorial Proposal (Not Official Rule)",
+      "url": null,
+      "publication_date": null
+    },
+    {
+      "source_id": "src-soul-gunday-post",
+      "source_type": "curated_context",
+      "source_origin": "curated_summary",
+      "publisher": "RivalIQ Curated Context (Original URL unavailable)",
+      "title": "Curated Reference: Team SouL Social Media Post (\"Gunday\")",
+      "url": null,
+      "publication_date": null
+    },
+    {
+      "source_id": "src-atanki-goblin-report",
+      "source_type": "curated_context",
+      "source_origin": "curated_summary",
+      "publisher": "RivalIQ Curated Context (Original URL unavailable)",
+      "title": "Curated Summary: Reported Day 1 Final-Match Confrontation (Atanki & Goblin)",
+      "url": null,
+      "publication_date": null
+    },
+    {
+      "source_id": "src-bmsd-gf-d3-m6-video",
+      "source_type": "tournament_broadcast",
+      "source_origin": "original_external",
+      "publisher": "Krafton India Esports (YouTube)",
+      "title": "[HINDI] BMSD 2026 | Grand Finals | Day 3 Match 6 Broadcast Segment (04:16:39 - 04:18:55)",
+      "url": "https://www.youtube.com/watch?v=-FksRuHMPeM",
+      "publication_date": "2026-10-18"
+    },
+    {
+      "source_id": "src-rntx-vasista-pecado-video",
+      "source_type": "third_party_highlight",
+      "source_origin": "original_external",
+      "publisher": "VEGETA GAMING (YouTube)",
+      "title": "RNTX vs VE Pecado Battle | Toilet Flush Fight (BGIS Week 2 Day 2 Group C Match 20 Highlight)",
+      "url": "https://www.youtube.com/watch?v=tCjaHQ4USgw",
+      "publication_date": "2026-01-23"
+    },
+    {
+      "source_id": "src-talkesport-treaty",
+      "source_type": "esports_journalism_video",
+      "source_origin": "original_external",
+      "publisher": "TalkEsport (YouTube)",
+      "title": "Treaty of Jonny Explained - Team Soul vs Orangutan's Ceasefire | BGMI BGMS 2026",
+      "url": "https://www.youtube.com/watch?v=CFp0-o7XAiY",
+      "publication_date": null
+    },
+    {
+      "source_id": "src-talkesport-og-recap",
+      "source_type": "esports_journalism_video",
+      "source_origin": "original_external",
+      "publisher": "TalkEsport (YouTube)",
+      "title": "Orangutan Proved Why They're BGMI's Most Consistent Team",
+      "url": "https://www.youtube.com/watch?v=LOAd2VrvXto",
+      "publication_date": null
+    },
+    {
+      "source_id": "src-liquipedia-bgms5",
+      "source_type": "esports_database",
+      "source_origin": "original_external",
+      "publisher": "Liquipedia",
+      "title": "BGMI Masters Series Season 5 (Teams, Rosters & Results)",
+      "url": "https://liquipedia.net/pubgmobile/BGMI_Masters_Series/Season_5",
+      "publication_date": null
+    },
+    {
+      "source_id": "src-liquipedia-bmsd",
+      "source_type": "esports_database",
+      "source_origin": "original_external",
+      "publisher": "Liquipedia",
+      "title": "Battlegrounds Mobile India Showdown (BMSD 2025 & 2026)",
+      "url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown",
+      "publication_date": null
+    },
+    {
+      "source_id": "src-talkesport-bmsd-w1",
+      "source_type": "esports_journalism_article",
+      "source_origin": "original_external",
+      "publisher": "TalkEsport",
+      "title": "BMSD 2026 Week 1: Team Soul and Nebula Esports Relegated",
+      "url": "https://www.talkesport.com/news/bmsd-2026-week-1-team-soul-and-nebula-esports-relegated-as-godlike-and-orangutan-hold-their-ground/",
+      "publication_date": "2026-09-25"
+    },
+    {
+      "source_id": "src-whitemarket-aadi",
+      "source_type": "esports_journalism_article",
+      "source_origin": "original_external",
+      "publisher": "White.Market",
+      "title": "Aadi links BMSD 2026 focus on Team SouL to alleged poaching (Notes: Unverified Claim)",
+      "url": "https://news.white.market/latest/aadi-links-bmsd-2026-team-soul-focus-to-alleged-poaching/",
+      "publication_date": "2026-11-17"
+    },
+    {
+      "source_id": "src-talkesport-bmps-drops",
+      "source_type": "esports_journalism_video",
+      "source_origin": "original_external",
+      "publisher": "TalkEsport (YouTube)",
+      "title": "BMPS 2026 Grand Finals Drop Clashes - Every Map, Every Rivalry Explained",
+      "url": "https://www.youtube.com/watch?v=DkegAWRyDZM",
+      "publication_date": null
+    },
+    {
+      "source_id": "src-fossbytes-bmps",
+      "source_type": "esports_journalism_article",
+      "source_origin": "original_external",
+      "publisher": "Fossbytes",
+      "title": "BMPS 2026 Grand Finals Day 1 Recap",
+      "url": "https://fossbytes.com/bmps-2026-grand-finals-day-1-recap/",
+      "publication_date": null
+    },
+    {
+      "source_id": "src-phoneocean-bgis",
+      "source_type": "third_party_highlight",
+      "source_origin": "original_external",
+      "publisher": "YouTube (@PhoneOCEAN)",
+      "title": "BGIS RNTX Aura Farming 'Welcome to Pecado' VE Banter | Highlights (Group D M19-21 & Group C M19-21)",
+      "url": "https://www.youtube.com/watch?v=c5xux5UNTt0",
+      "publication_date": "2026-01-23"
+    },
+    {
+      "source_id": "src-talkesport-aadi-poaching",
+      "source_type": "esports_journalism_article",
+      "source_origin": "original_external",
+      "publisher": "TalkEsport",
+      "title": "Aadi Explains Team SouL Targeting, Alleges Poaching",
+      "url": "https://www.talkesport.com/mobile-gaming/bgmi/aadi-explains-team-soul-targeting-alleges-poaching/",
+      "publication_date": "2026-11-17"
+    },
+    {
+      "source_id": "src-talkesport-aadi-sid-video",
+      "source_type": "esports_journalism_video",
+      "source_origin": "original_external",
+      "publisher": "TalkEsport (YouTube)",
+      "title": "Aadi vs Team Soul Explained: The BMSD Targeting, the Ayogi Call Claim and Sid's Response",
+      "url": "https://www.youtube.com/watch?v=VUP5cDcgTW0",
+      "publication_date": "2026-11-18"
+    },
+    {
+      "source_id": "src-jodemo-soul-nebula-clip",
+      "source_type": "third_party_highlight",
+      "source_origin": "original_external",
+      "publisher": "JODEMO GAMING (YouTube)",
+      "title": "Nebula Targets Team SouL in BMSD 2026 Grand Finals Day 3 Match 6 (Match 18 Footage)",
+      "url": "https://www.youtube.com/watch?v=GrgVsdVK4J8&t=62s",
+      "publication_date": "2026-10-19"
+    },
+    {
+      "source_id": "src-gamezo-welcome-pecado",
+      "source_type": "third_party_highlight",
+      "source_origin": "original_external",
+      "publisher": "Gamezo Tech (YouTube)",
+      "title": "Welcome To Pecado: RNTX vs Vasista Banter Clip (BGIS / BMPS)",
+      "url": "https://www.youtube.com/watch?v=eOKkzmk7PiU",
+      "publication_date": "2026-06-22"
+    },
+    {
+      "source_id": "src-ie-kohli-williams",
+      "source_type": "sports_journalism",
+      "source_origin": "original_external",
+      "publisher": "The Indian Express",
+      "title": "Watch: When Kesrick Williams' gave notebook send-off to Virat Kohli during Jamaica T20I in 2017",
+      "url": "https://indianexpress.com/article/sports/cricket/watch-when-kesrick-williams-gave-notebook-send-off-to-virat-kohli-during-jamaica-t20i-in-2017-6155006/",
+      "publication_date": "2019-12-07"
+    },
+    {
+      "source_id": "src-quint-kohli-williams",
+      "source_type": "sports_journalism",
+      "source_origin": "original_external",
+      "publisher": "The Quint",
+      "title": "Virat Kohli Imitates Kesrick Williams With The Notebook Celebration",
+      "url": "https://www.thequint.com/sports/cricket/virat-imitates-kesrick-williams-with-the-notebook-celebration",
+      "publication_date": "2019-12-06"
+    },
+    {
+      "source_id": "src-ndtv-williams-2t20",
+      "source_type": "sports_journalism",
+      "source_origin": "original_external",
+      "publisher": "NDTV Sports",
+      "title": "No 'Notebook', Kesrick Williams Does 'Shush' Gesture After Dismissing Virat Kohli",
+      "url": "https://sports.ndtv.com/india-vs-west-indies-2019/virat-kohli-vs-kesrick-williams-rivalry-continues-as-west-indies-bowler-changes-celebration-in-2nd-t-2145564",
+      "publication_date": "2019-12-09"
+    },
+    {
+      "source_id": "src-ie-ipl2023",
+      "source_type": "sports_journalism",
+      "source_origin": "original_external",
+      "publisher": "The Indian Express",
+      "title": "IPL 2023: Virat Kohli, Gautam Gambhir and Naveen-ul-Haq fined for breaching the IPL Code of Conduct",
+      "url": "https://indianexpress.com/article/sports/ipl/ipl-2023-virat-kohli-gautam-gambhir-and-naveen-ul-haq-fined-for-breaching-the-ipl-code-of-conduct-8586444/",
+      "publication_date": "2023-05-02"
+    },
+    {
+      "source_id": "src-ht-ipl2023",
+      "source_type": "sports_journalism",
+      "source_origin": "original_external",
+      "publisher": "Hindustan Times",
+      "title": "BCCI takes strict action against Virat Kohli, Gautam Gambhir, Naveen-ul-Haq",
+      "url": "https://www.hindustantimes.com/cricket/bcci-takes-strict-action-against-virat-kohli-gautam-gambhir-naveen-ul-haq-punishes-them-for-ugly-fight-101683000454628.html",
+      "publication_date": "2023-05-02"
+    },
+    {
+      "source_id": "src-toi-ipl2023",
+      "source_type": "sports_journalism",
+      "source_origin": "original_external",
+      "publisher": "Times of India",
+      "title": "IPL 2023: What led to Virat Kohli-Gautam Gambhir spat",
+      "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ipl-2023-what-led-to-virat-kohli-gautam-gambhir-spat/articleshow/99949517.cms",
+      "publication_date": "2023-05-03"
+    },
+    {
+      "source_id": "src-icc-konstas",
+      "source_type": "official_governing_body",
+      "source_origin": "original_external",
+      "publisher": "International Cricket Council (ICC)",
+      "title": "Kohli sanctioned for Konstas incident on Boxing Day",
+      "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/kohli-sanctioned-for-konstas-incident-on-boxing-day",
+      "publication_date": "2024-12-26"
+    },
+    {
+      "source_id": "src-guardian-konstas",
+      "source_type": "sports_journalism",
+      "source_origin": "original_external",
+      "publisher": "The Guardian",
+      "title": "Virat Kohli fined 20% of match fee after Sam Konstas confrontation",
+      "url": "https://www.theguardian.com/sport/2024/dec/26/virat-kohli-sam-konstas-confrontation-boxing-day-test-india-vs-australia-cricket-sanction",
+      "publication_date": "2024-12-26"
+    },
+    {
+      "source_id": "src-iplt20-rcb-lsg-2023-video",
+      "source_type": "tournament_broadcast",
+      "source_origin": "original_external",
+      "publisher": "Indian Premier League (IPL)",
+      "title": "LSG vs RCB Match 43 Official IPL Video Archive",
+      "url": "https://www.iplt20.com/matches/b74b4965-af96-4260-bae0-9df0b1488520/lucknow-super-giants-vs-royal-challengers-bangalore/video",
+      "publication_date": "2023-05-01"
+    },
+    {
+      "source_id": "src-ca-kohli-konstas-video",
+      "source_type": "tournament_broadcast",
+      "source_origin": "original_external",
+      "publisher": "Cricket Australia (cricket.com.au)",
+      "title": "Kohli collision with Konstas 'totally unnecessary' says Ravi Shastri | Australia v India 2024-25",
+      "url": "https://www.youtube.com/watch?v=LHg0IhDh82s",
+      "publication_date": "2024-12-26"
+    },
+    {
+      "source_id": "src-wisden-ipl2023-seq",
+      "source_type": "sports_journalism",
+      "source_origin": "original_external",
+      "publisher": "Wisden",
+      "title": "Explained: The exact sequence of events that led to the Kohli-Naveen-Gambhir post-match clash",
+      "url": "https://www.wisden.com/series/indian-premier-league-2023/cricket-news/explained-the-exact-sequence-of-events-that-led-to-the-kohli-naveen-gambhir-post-match-clash",
+      "publication_date": "2023-05-02"
+    },
+    {
+      "source_id": "src-wisden-ipl2023-vid",
+      "source_type": "sports_journalism",
+      "source_origin": "original_external",
+      "publisher": "Wisden",
+      "title": "Watch: Virat Kohli gets into heated argument with Gautam Gambhir, Naveen-ul-Haq in ugly post-match clash",
+      "url": "https://www.wisden.com/series/indian-premier-league-2023/cricket-news/wach-virat-kohli-heated-argument-gautam-gambhir-lsg-ugly-post-match-clash",
+      "publication_date": "2023-05-01"
+    },
+    {
+      "source_id": "src-kunal-rcb-lsg-stadium-video",
+      "source_type": "third_party_highlight",
+      "source_origin": "original_external",
+      "publisher": "Kunal Makhija (YouTube)",
+      "title": "Fight Between LSG AND RCB LUCKNOW AFTER MATCH | Virat Kohli vs Gautam Gambhir 1st May 2023",
+      "url": "https://www.youtube.com/watch?v=Kj6WxGocFrY",
+      "publication_date": "2023-05-01"
+    },
+    {
+      "source_id": "src-ca-starc-pollard-report",
+      "source_type": "sports_journalism",
+      "source_origin": "original_external",
+      "publisher": "Cricket Australia (cricket.com.au)",
+      "title": "Starc, Pollard fire up in IPL",
+      "url": "https://www.cricket.com.au/news/3260823/starc-pollard-fire-up-in-ipl",
+      "publication_date": "2014-05-06"
+    },
+    {
+      "source_id": "src-ca-starc-pollard-penalties",
+      "source_type": "sports_journalism",
+      "source_origin": "original_external",
+      "publisher": "Cricket Australia (cricket.com.au)",
+      "title": "Starc and Pollard cop penalties",
+      "url": "https://www.cricket.com.au/news/3258634/starc-and-pollard-cop-penalties",
+      "publication_date": "2014-05-07"
+    },
+    {
+      "source_id": "src-toi-starc-pollard",
+      "source_type": "sports_journalism",
+      "source_origin": "original_external",
+      "publisher": "Times of India",
+      "title": "Pollard, Starc in ugly on-field spat during MI-RCB game",
+      "url": "https://timesofindia.indiatimes.com/news/pollard-starc-in-ugly-on-field-spat-during-mi-rcb-game/articleshow/34746588.cms",
+      "publication_date": "2014-05-06"
+    },
+    {
+      "source_id": "src-maxframes-starc-pollard-video",
+      "source_type": "third_party_highlight",
+      "source_origin": "original_external",
+      "publisher": "MaxFrames HD (YouTube)",
+      "title": "The Pollard And Starc Rivalry | MI vs RCB Match 27 (May 6, 2014) Footage",
+      "url": "https://www.youtube.com/watch?v=57mwFqwQWTA",
+      "publication_date": null
+    }
+  ]
+}

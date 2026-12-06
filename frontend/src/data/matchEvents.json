@@ -1,0 +1,30 @@
+{
+  "matchId": "bgms-s5-gf-d1-m6",
+  "segment": {
+    "startSeconds": 17596,
+    "endSeconds": 17874,
+    "startLabel": "4:53:16",
+    "endLabel": "4:57:54"
+  },
+  "events": [
+    {
+      "event_id": "evt-jonny-compound-intro",
+      "timestamp": 17596,
+      "timestampLabel": "4:53:16",
+      "title": "The Story Behind Jonny Compound",
+      "description": "Jonny Compound became the centre of a territorial dispute involving Orangutan's Rozhok landing area and Team SouL's School/Apartments area.",
+      "category": "Rivalry Context",
+      "related_teams": ["Team SouL", "Orangutan"],
+      "source": "RivalIQ Curated Match Context",
+      "confidence": "Reported Context",
+      "status": "Reported Context",
+      "disclaimer": "This is an introductory story card, not a claim that a specific elimination happened at this timestamp.",
+      "completeStory": [
+        "Orangutan's Rozhok landing area and Team SouL's School/Apartments area border Jonny Compound on Erangel, turning it into a contested focal point.",
+        "Orangutan captain Aaru addressed the territorial dispute publicly in a livestream titled \"Team Soul Just Shut Up\" and proposed an informal territorial understanding involving Rozhok, Jonny Compound, School, and Apartments.",
+        "That proposal was an informal discussion, not an official tournament agreement or rule.",
+        "Team SouL subsequently posted \"Gunday\", adding to community discussion ahead of the reported Day 1 confrontation where OG's Atanki eliminated SouL's Goblin at Jonny Compound."
+      ]
+    }
+  ]
+}

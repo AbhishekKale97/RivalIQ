@@ -1,0 +1,44 @@
+{
+  "sourceLabel": "Predefined Local Knowledge Base",
+  "disclaimer": "Answers come from curated local JSON data. A live FastAPI + Gemini backend is not connected in this version.",
+  "suggestedQuestions": [
+    "What was Aaru's ceasefire proposal?",
+    "Why were SouL and OG fighting over Jonny Compound?",
+    "Why was Atanki eliminating Goblin significant?",
+    "What is the history behind the SouL vs OG rivalry?"
+  ],
+  "entries": [
+    {
+      "id": "q-jonny-compound",
+      "question": "Why are SouL and OG fighting over Jonny Compound?",
+      "keywords": ["why", "fighting", "jonny compound", "dispute", "soul", "og", "rozhok", "school", "apartments"],
+      "classification": "Reported Context + Attributed Claims",
+      "answer": "Jonny Compound sits between Orangutan's Rozhok landing area and Team SouL's School/Apartments area on Erangel. Because both teams' early-game territory and rotations bordered Jonny Compound, it became the center of a drop-location dispute. The tension escalated publicly when OG captain Aaru discussed it on his \"Team Soul Just Shut Up\" livestream and Team SouL subsequently posted \"Gunday\", turning their Grand Finals clashes at Jonny Compound into a headline rivalry.",
+      "sources": ["Drop-Location Dispute Context", "Aaru Livestream", "Team SouL \"Gunday\" Post"]
+    },
+    {
+      "id": "q-aaru-proposal",
+      "question": "What was Aaru's ceasefire proposal?",
+      "keywords": ["aaru", "ceasefire", "proposal", "understanding", "shut up", "livestream", "agreement"],
+      "classification": "Attributed Claim + Rule Clarification",
+      "answer": "In a livestream titled \"Team Soul Just Shut Up\", Orangutan captain Aaru discussed the drop dispute and proposed an informal territorial understanding covering Rozhok, Jonny Compound, School, and Apartments. Importantly, this was an informal proposal attributed to Aaru—not an official tournament agreement or rule enforced by BGMS Season 5 organizers.",
+      "sources": ["Aaru Livestream (\"Team Soul Just Shut Up\")", "Tournament Governance Clarification"]
+    },
+    {
+      "id": "q-og-importance",
+      "question": "Why is Jonny Compound important for OG?",
+      "keywords": ["important", "og", "orangutan", "rozhok", "jonny"],
+      "classification": "Reported Context",
+      "answer": "Orangutan drops at Rozhok, which borders Jonny Compound right next to Team SouL's School/Apartments area. Control or contest around Jonny Compound directly affects Orangutan's early-game breathing room, looting boundary, and rotation edge out of Rozhok—which is why it featured prominently in captain Aaru's discussion of Rozhok, Jonny Compound, School, and Apartments.",
+      "sources": ["Erangel Drop-Zone Context", "Aaru Livestream Discussion"]
+    },
+    {
+      "id": "q-atanki-goblin",
+      "question": "What happened between Atanki and Goblin?",
+      "keywords": ["atanki", "goblin", "eliminated", "kill", "fight", "day 1", "match 6"],
+      "classification": "Reported Match Event",
+      "answer": "During the reported Day 1 final-match confrontation (BGMS Season 5 Grand Finals, Day 1, Match 6 on Erangel), Orangutan's Atanki eliminated Team SouL's Goblin at Jonny Compound. Because Jonny Compound was already the focal point of the Rozhok vs School/Apartments territorial dispute, this elimination carried heightened significance for fans watching the broadcast.",
+      "sources": ["Reported Day 1 Match 6 Confrontation"]
+    }
+  ]
+}

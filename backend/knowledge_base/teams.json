@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "tournament_id": "bgms-s5-gf",
+  "max_teams": 16,
+  "teams": [
+    {
+      "team_id": "team-soul",
+      "name": "Team SouL",
+      "sport_id": "bgmi",
+      "short_name": "SouL",
+      "aliases": ["SouL", "Team SouL", "Soul", "iQOO SouL", "iQOOSOUL", "S8UL"],
+      "erangel_drop_zone": "School / Apartments",
+      "contested_zones": ["Jonny Compound"],
+      "players_in_kb": [
+        {
+          "ign": "Goblin",
+          "context": "Reportedly eliminated by Orangutan's Atanki at Jonny Compound during the Day 1 final-match confrontation."
+        }
+      ],
+      "summary": "Team SouL's School/Apartments landing area borders Jonny Compound. Team SouL subsequently posted \"Gunday\", which became part of community discussion around the rivalry with Orangutan."
+    },
+    {
+      "team_id": "orangutan",
+      "name": "Orangutan",
+      "sport_id": "bgmi",
+      "short_name": "OG",
+      "aliases": ["OG", "Orangutan", "Orangutan Gaming", "Team Orangutan", "iQOO Orangutan", "OGAaru"],
+      "erangel_drop_zone": "Rozhok",
+      "contested_zones": ["Jonny Compound"],
+      "players_in_kb": [
+        {
+          "ign": "Aaru",
+          "role": "Captain",
+          "context": "Discussed the Jonny Compound territorial dispute in a livestream titled \"Team Soul Just Shut Up\" and proposed an informal territorial understanding involving Rozhok, Jonny Compound, School, and Apartments."
+        },
+        {
+          "ign": "Atanki",
+          "context": "Reportedly eliminated Team SouL's Goblin at Jonny Compound during the Day 1 final-match confrontation."
+        }
+      ],
+      "summary": "Orangutan's Rozhok landing area borders Jonny Compound. Captain Aaru publicly shared Orangutan's perspective and floated an informal territorial understanding (not an official tournament rule)."
+    },
+    {
+      "team_id": "nebula",
+      "name": "Nebula",
+      "sport_id": "bgmi",
+      "short_name": "Nebula",
+      "aliases": ["Nebula", "Nebula Esports", "NBE", "Team Nebula"]
+    },
+    {
+      "team_id": "revenant-xspark",
+      "name": "Revenant XSpark",
+      "sport_id": "bgmi",
+      "short_name": "RNTX",
+      "aliases": ["RNTX", "Revenant XSpark", "Revenant", "XSpark", "iQOO Revenant XSpark", "TeamXSpark"]
+    },
+    {
+      "team_id": "vasista-esports",
+      "name": "Vasista Esports",
+      "sport_id": "bgmi",
+      "short_name": "Vasista",
+      "aliases": ["Vasista Esports", "Vasista", "VE"]
+    },
+    {
+      "team_id": "team-cricket-ind",
+      "name": "India Men's Cricket Team",
+      "sport_id": "cricket",
+      "short_name": "IND",
+      "aliases": ["IND", "Team India", "India"]
+    },
+    {
+      "team_id": "team-cricket-wi",
+      "name": "West Indies Men's Cricket Team",
+      "sport_id": "cricket",
+      "short_name": "WI",
+      "aliases": ["WI", "West Indies"]
+    },
+    {
+      "team_id": "team-cricket-aus",
+      "name": "Australia Men's Cricket Team",
+      "sport_id": "cricket",
+      "short_name": "AUS",
+      "aliases": ["AUS", "Australia"]
+    },
+    {
+      "team_id": "team-ipl-rcb",
+      "name": "Royal Challengers Bangalore",
+      "sport_id": "cricket",
+      "short_name": "RCB",
+      "aliases": ["RCB", "Royal Challengers Bangalore", "Royal Challengers Bengaluru"]
+    },
+    {
+      "team_id": "team-ipl-lsg",
+      "name": "Lucknow Super Giants",
+      "sport_id": "cricket",
+      "short_name": "LSG",
+      "aliases": ["LSG", "Lucknow Super Giants"]
+    },
+    {
+      "team_id": "team-ipl-mi",
+      "name": "Mumbai Indians",
+      "sport_id": "cricket",
+      "short_name": "MI",
+      "aliases": ["MI", "Mumbai Indians"]
+    }
+  ]
+}

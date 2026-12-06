@@ -1,0 +1,1 @@
+"""RivalIQ FastAPI backend package."""

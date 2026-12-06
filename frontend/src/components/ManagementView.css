@@ -1,0 +1,131 @@
+.mgmt-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.mgmt-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.mgmt-row--4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.mgmt-selectors-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.mgmt-chips-block {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mgmt-chips-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.mgmt-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.mgmt-chip {
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background: rgba(15, 23, 42, 0.72);
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 500;
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.mgmt-chip.is-active {
+  border-color: var(--accent-blue);
+  background: rgba(56, 189, 248, 0.14);
+  color: var(--text-primary);
+}
+
+.mgmt-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.mgmt-select-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: rgba(10, 13, 22, 0.7);
+  color: var(--text-primary);
+  text-align: left;
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.mgmt-select-card > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.mgmt-select-card strong {
+  font-size: 13px;
+}
+
+.mgmt-select-card span {
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.mgmt-select-card.is-selected {
+  border-color: var(--accent-purple);
+  background: rgba(168, 85, 247, 0.12);
+}
+
+.mgmt-filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.mgmt-status.is-approved {
+  color: #4ade80;
+  border-color: rgba(74, 222, 128, 0.4);
+}
+
+.mgmt-status.is-pending {
+  color: #fbbf24;
+  border-color: rgba(251, 191, 36, 0.4);
+}
+
+.mgmt-status.is-rejected {
+  color: #f87171;
+  border-color: rgba(248, 113, 113, 0.4);
+}
+
+@media (max-width: 900px) {
+  .mgmt-row,
+  .mgmt-row--4,
+  .mgmt-selectors-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
