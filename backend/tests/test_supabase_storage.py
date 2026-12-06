@@ -162,6 +162,16 @@ class SupabaseStorageTests(unittest.TestCase):
         # Pre-existing row MUST remain untouched
         self.assertEqual(mock_db.rows["sports"]["content"]["sports"][0]["name"], "BGMI Custom Supabase")
 
+        # Verify sb_secret_ key uses apikey header only and never Authorization: Bearer
+        direct_headers = storage._headers()
+        self.assertEqual(direct_headers.get("apikey"), self.secret_key)
+        self.assertNotIn("Authorization", direct_headers)
+        self.assertTrue(len(mock_db.requests) > 0)
+        for _method, _url, req_headers in mock_db.requests:
+            lowered = {k.lower(): v for k, v in req_headers.items()}
+            self.assertEqual(lowered.get("apikey"), self.secret_key)
+            self.assertNotIn("authorization", lowered)
+
         # Subsequent startup skips everything
         second_seed = storage.seed_missing_docs(self.kb_dir)
         self.assertEqual(second_seed, [])

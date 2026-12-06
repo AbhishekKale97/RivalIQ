@@ -156,7 +156,6 @@ class SupabaseKnowledgeBaseStorage:
     def _headers(self, extra: Optional[dict[str, str]] = None) -> dict[str, str]:
         headers = {
             "apikey": self._service_role_key,
-            "Authorization": f"Bearer {self._service_role_key}",
             "Content-Type": "application/json",
             "Accept": "application/json",
         }
